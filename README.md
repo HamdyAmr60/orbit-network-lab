@@ -2,7 +2,7 @@
 
 An enterprise network lab built in GNS3 for a fictional company, Orbit. One site, two simulated internet lines, and the full path from an access port to the firewall: VLANs and trunking, an EtherChannel core pair, HSRP gateways on router-on-a-stick, OSPF, a Windows Server domain, and a FortiGate HA pair with SD-WAN across two WAN lines.
 
-The lab is built device by device: the four switches, then the two routers, then the server, then the firewalls, then a test of the whole network.
+The lab is built device by device: the four campus switches, then the two routers, then the server, then the firewalls with their two WAN switches, then a test of the whole network.
 
 ![The Orbit lab in GNS3](./gns3-project.jpg)
 
